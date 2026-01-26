@@ -1,6 +1,7 @@
 # 📘 DAILY MOOD
   
-**DAILY MOOD**는 단순한 일기 관리 앱을 넘어, 사용자의 감정을 기록하고 분석하여 **사회적 약자(청소년, 노약자, 장애인 등)의 정서적 돌봄**을 지원하는 서비스입니다.  
+**DAILY MOOD**는 단순한 일기 관리 앱을 넘어사용자의 감정을 기록하고 분석하고  
+**사회적 약자(청소년, 노약자, 장애인 등)의 정서적 돌봄**을 지원하는 서비스입니다.  
 <br/>
 
 <img width="1908" height="1068" alt="image" src="https://github.com/user-attachments/assets/8bd86d93-1499-4a97-b510-08e0753cc3e3" />
